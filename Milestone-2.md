@@ -2,16 +2,16 @@
 
 | completion status | what needs to be done | description | revision history | assigned |
 |------|--------|--------|--------|--------|
-| <ul><li>- [x] completed</li></ul> | Complete Wiki page version 1 | added the basic fields required for the wiki page for Milestone 2, including modifications, assigning work, and logging | | |
-| <ul><li>- [ ] incomplete</li></ul> | rough draft Collab diagram 1X |  | | |
-| <ul><li>- [ ] incomplete</li></ul> | rough draft sequence diagram 5x |  | | |
-| <ul><li>- [ ] incomplete</li></ul> | rough draft activity diagram 1X (swim lanes)|  | | |
-| <ul><li>- [ ] incomplete</li></ul> | rough draft state machine diagram 5x |  | | |
-| <ul><li>- [ ] incomplete</li></ul> | rough draft DFD LV 0 1X |  | | |
-| <ul><li>- [ ] incomplete</li></ul> | rough draft DFD LV 1 1X |  | | |
-| <ul><li>- [ ] incomplete</li></ul> | rough draft ERD diagram 1X |  | | |
-| <ul><li>- [ ] incomplete</li></ul> | rough draft Component diagram 1X |  |  | |
-| <ul><li>- [ ] incomplete</li></ul> | rough draft Deployment diagram 1X |  | | |
+| <ul><li>- [x] completed</li></ul> | Complete Wiki page version 1 | added the basic fields required for the wiki page for Milestone 2, including modifications, assigning work, and logging | October 1, 2024 | Muntaj |
+| <ul><li>- [ ] incomplete</li></ul> | rough draft Collab diagram 1X |  |  | Aidan |
+| <ul><li>- [ ] incomplete</li></ul> | rough draft sequence diagram 5x |  | | Nolan |
+| <ul><li>- [ ] incomplete</li></ul> | rough draft activity diagram 1X (swim lanes)|  | | Nolan |
+| <ul><li>- [ ] incomplete</li></ul> | rough draft state machine diagram 5x |  | | Muntaj |
+| <ul><li>- [ ] incomplete</li></ul> | rough draft DFD LV 0 1X |  | | Julian |
+| <ul><li>- [ ] incomplete</li></ul> | rough draft DFD LV 1 1X |  | | Julian |
+| <ul><li>- [ ] incomplete</li></ul> | rough draft ERD diagram 1X |  | | Aidan |
+| <ul><li>- [ ] incomplete</li></ul> | rough draft Component diagram 1X |  |  | Owen |
+| <ul><li>- [ ] incomplete</li></ul> | rough draft Deployment diagram 1X |  | | Owen |
 
 
 
