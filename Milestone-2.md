@@ -3,6 +3,7 @@
 | completion status | what needs to be done | description | revision history | assigned |
 |------|--------|--------|--------|--------|
 | <ul><li>- [x] completed</li></ul> | Complete Wiki page version 1 | added the basic fields required for the wiki page for Milestone 2, including modifications, assigning work, and logging | October 1, 2024 | Muntaj |
+| <ul><li>- [x] completed</li></ul> | Complete Class Diagram | added the class diagram for our system, which indicates how the classes will communicate and inheritance will work with multiplicity | October 1, 2024 | All |
 | <ul><li>- [ ] incomplete</li></ul> | rough draft Collab diagram 1X |  |  | Aidan |
 | <ul><li>- [ ] incomplete</li></ul> | rough draft sequence diagram 5x |  | | Nolan |
 | <ul><li>- [ ] incomplete</li></ul> | rough draft activity diagram 1X (swim lanes)|  | | Nolan |
