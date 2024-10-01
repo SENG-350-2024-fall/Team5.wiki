@@ -2,7 +2,7 @@
 
 | completion status | what needs to be done | description | revision history | assigned |
 |------|--------|--------|--------|--------|
-| <ul><li>- [ ] todo</li></ul> | example task | example description | today | to me |
+| <ul><li>- [x] completed</li></ul> | Complete Wiki page version 1 | added the basic fields required for the wiki page for Milestone 2, including modifications, assigning work, and logging | October 1, 2024 | Muntaj Gill |
 
 
 
