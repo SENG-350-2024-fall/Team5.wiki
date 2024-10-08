@@ -15,12 +15,12 @@
 | <ul><li>- [ ] incomplete</li></ul> | rough draft Deployment diagram 1X |  | | Owen |
 
 # Diagrams:
-#### [Class Model]()
-#### [Collaboration Model]()
+#### [Class Model](https://github.com/SENG-350-2024-fall/Team5/wiki/Class-Model)
+#### [Collaboration Model](https://github.com/SENG-350-2024-fall/Team5/wiki/Collaboration-Model)
 #### [Sequence Models]()
 #### [Activity Model]()
 #### [State Models]()
-#### [Data Flow Models]()
+#### [Data Flow Models](https://github.com/SENG-350-2024-fall/Team5/wiki/Data-Flow-Model)
 #### [Entity Relationship Model](https://github.com/SENG-350-2024-fall/Team5/wiki/Entity-Relationship-Model)
 #### [Component Model]()
 #### [Deployment Model]()
