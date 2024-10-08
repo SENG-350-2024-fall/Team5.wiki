@@ -5,8 +5,8 @@
 | <ul><li>- [x] complete</li></ul> | Complete Wiki page version 1 | added the basic fields required for the wiki page for Milestone 2, including modifications, assigning work, and logging | October 1, 2024 | Muntaj |
 | <ul><li>- [x] complete</li></ul> | Complete Class Diagram | added the class diagram for our system, which indicates how the classes will communicate and inheritance will work with multiplicity | October 1, 2024 | All |
 | <ul><li>- [x] complete</li></ul> | rough draft Collab diagram 1X |  | October 7, 2024 | Aidan |
-| <ul><li>- [ ] incomplete</li></ul> | rough draft sequence diagram 5x |  | | Nolan |
-| <ul><li>- [ ] incomplete</li></ul> | rough draft activity diagram 1X (swim lanes)|  | | Nolan |
+| <ul><li>- [x] complete</li></ul> | rough draft sequence diagram 5x |  | October 8, 2024 | Nolan |
+| <ul><li>- [x] complete</li></ul> | rough draft activity diagram 1X (swim lanes)|  | October 8, 2024 | Nolan |
 | <ul><li>- [ ] incomplete</li></ul> | rough draft state machine diagram 5x |  | | Muntaj |
 | <ul><li>- [x] complete</li></ul> | rough draft DFD LV 0 1X | dfd 0/context complete | October 8, 2024 | Julian |
 | <ul><li>- [x] complete</li></ul> | rough draft DFD LV 1 1X | dfd 1 in progress. Need to check for consistency across diagrams | October 8, 2024 | Julian |
@@ -17,8 +17,8 @@
 # Diagrams:
 #### [Class Model](https://github.com/SENG-350-2024-fall/Team5/wiki/Class-Model)
 #### [Collaboration Model](https://github.com/SENG-350-2024-fall/Team5/wiki/Collaboration-Model)
-#### [Sequence Models]()
-#### [Activity Model]()
+#### [Sequence Models](https://github.com/SENG-350-2024-fall/Team5/wiki/Sequence-Model)
+#### [Activity Model](https://github.com/SENG-350-2024-fall/Team5/wiki/Activity-Model)
 #### [State Models]()
 #### [Data Flow Models](https://github.com/SENG-350-2024-fall/Team5/wiki/Data-Flow-Model)
 #### [Entity Relationship Model](https://github.com/SENG-350-2024-fall/Team5/wiki/Entity-Relationship-Model)
