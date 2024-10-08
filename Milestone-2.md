@@ -1,6 +1,6 @@
 # To Do list:
 
-| completion status | what needs to be done | description | revision history | assigned |
+| completion status | what needs to be done | description | Last Updated | assigned |
 |------|--------|--------|--------|--------|
 | <ul><li>- [x] complete</li></ul> | Complete Wiki page version 1 | added the basic fields required for the wiki page for Milestone 2, including modifications, assigning work, and logging | October 1, 2024 | Muntaj |
 | <ul><li>- [x] complete</li></ul> | Complete Class Diagram | added the class diagram for our system, which indicates how the classes will communicate and inheritance will work with multiplicity | October 1, 2024 | All |
