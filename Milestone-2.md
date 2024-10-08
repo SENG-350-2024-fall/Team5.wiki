@@ -4,13 +4,13 @@
 |------|--------|--------|--------|--------|
 | <ul><li>- [x] completed</li></ul> | Complete Wiki page version 1 | added the basic fields required for the wiki page for Milestone 2, including modifications, assigning work, and logging | October 1, 2024 | Muntaj |
 | <ul><li>- [x] completed</li></ul> | Complete Class Diagram | added the class diagram for our system, which indicates how the classes will communicate and inheritance will work with multiplicity | October 1, 2024 | All |
-| <ul><li>- [ ] incomplete</li></ul> | rough draft Collab diagram 1X |  |  | Aidan |
+| <ul><li>- [x] incomplete</li></ul> | rough draft Collab diagram 1X |  |  | Aidan |
 | <ul><li>- [ ] incomplete</li></ul> | rough draft sequence diagram 5x |  | | Nolan |
 | <ul><li>- [ ] incomplete</li></ul> | rough draft activity diagram 1X (swim lanes)|  | | Nolan |
 | <ul><li>- [ ] incomplete</li></ul> | rough draft state machine diagram 5x |  | | Muntaj |
 | <ul><li>- [x] complete</li></ul> | rough draft DFD LV 0 1X | dfd 0/context complete | Oct 8 | Julian |
 | <ul><li>- [x] complete</li></ul> | rough draft DFD LV 1 1X | dfd 1 in progress. Need to check for consistency across diagrams | Oct 8 | Julian |
-| <ul><li>- [ ] incomplete</li></ul> | rough draft ERD diagram 1X |  | | Aidan |
+| <ul><li>- [x] incomplete</li></ul> | rough draft ERD diagram 1X |  | | Aidan |
 | <ul><li>- [ ] incomplete</li></ul> | rough draft Component diagram 1X |  |  | Owen |
 | <ul><li>- [ ] incomplete</li></ul> | rough draft Deployment diagram 1X |  | | Owen |
 
