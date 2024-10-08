@@ -25,3 +25,7 @@ If the diagnosis is not urgent, the patient can view nearby clinic capacity to c
 # DFD Level 1
 ![DFD 1 drawio](https://github.com/SENG-350-2024-fall/Team5/blob/main/Milestone2/Diagrams/pngs/DFD1.drawio.png)
 ## DFD level 1 textual description
+Databases: Clinic Capacity, Triage Database, Account Database  
+Clinic Capacity: this database will be an external information source.  
+Triage Database: this database will store triage forms.  
+Account Database: this database will store user account information.  
