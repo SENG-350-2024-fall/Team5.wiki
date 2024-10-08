@@ -14,7 +14,16 @@
 | <ul><li>- [ ] incomplete</li></ul> | rough draft Component diagram 1X |  |  | Owen |
 | <ul><li>- [ ] incomplete</li></ul> | rough draft Deployment diagram 1X |  | | Owen |
 
-
+# Diagrams:
+#### [Class Model]()
+#### [Collaboration Model]()
+#### [Sequence Models]()
+#### [Activity Model]()
+#### [State Models]()
+#### [Data Flow Models]()
+#### [Entity Relationship Model]()
+#### [Component Model]()
+#### [Deployment Model]()
 
 
 # Modifications to previous work:
