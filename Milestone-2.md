@@ -21,7 +21,7 @@
 #### [Activity Model]()
 #### [State Models]()
 #### [Data Flow Models]()
-#### [Entity Relationship Model](https://github.com/SENG-350-2024-fall/Team5/wiki/ERD)
+#### [Entity Relationship Model](https://github.com/SENG-350-2024-fall/Team5/wiki/Entity-Relationship-Model)
 #### [Component Model]()
 #### [Deployment Model]()
 
