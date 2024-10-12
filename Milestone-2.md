@@ -4,15 +4,15 @@
 |------|--------|--------|--------|--------|
 | <ul><li>- [x] complete</li></ul> | Complete Wiki page version | added the basic fields required for the wiki page for Milestone 2, including modifications, assigning work, and logging | October 8, 2024 | Muntaj |
 | <ul><li>- [x] complete</li></ul> | Complete Class Diagram | added the class diagram for our system, which indicates how the classes will communicate and inheritance will work with multiplicity | October 1, 2024 | All |
-| <ul><li>- [x] complete</li></ul> | rough draft Collab diagram 1X |  | October 7, 2024 | Aidan |
-| <ul><li>- [x] complete</li></ul> | Collab diagram finished with textual description 1X |  | October 12, 2024 | Aidan |
+| <ul><li>- [x] complete</li></ul> | rough draft Collab diagram 1X | created rough draft for collab diagram with no textual description yet | October 7, 2024 | Aidan |
+| <ul><li>- [x] complete</li></ul> | Collab diagram finished with textual description 1X | wrote textual description | October 12, 2024 | Aidan |
 | <ul><li>- [x] complete</li></ul> | rough draft sequence diagram 5x | created rough draft of all 5 sequence diagrams | October 8, 2024 | Nolan |
 | <ul><li>- [x] complete</li></ul> | rough draft activity diagram 1X (swim lanes)| created rough draft of swimlane | October 8, 2024 | Nolan |
 | <ul><li>- [ ] incomplete</li></ul> | rough draft state machine diagram 5x |  | | Muntaj |
 | <ul><li>- [x] complete</li></ul> | rough draft DFD LV 0 1X | dfd 0/context complete | October 8, 2024 | Julian |
 | <ul><li>- [x] complete</li></ul> | rough draft DFD LV 1 1X | dfd 1 in progress. Need to check for consistency across diagrams | October 8, 2024 | Julian |
-| <ul><li>- [x] complete</li></ul> | rough draft ERD diagram 1X |  | October 8, 2024 | Aidan |
-| <ul><li>- [x] complete</li></ul> | ERD diagram finished with textual description 1X |  | October 12, 2024 | Aidan |
+| <ul><li>- [x] complete</li></ul> | rough draft ERD diagram 1X | created rough draft for ERD diagram with no textual description yet | October 8, 2024 | Aidan |
+| <ul><li>- [x] complete</li></ul> | ERD diagram finished with textual description 1X | wrote textual description | October 12, 2024 | Aidan |
 | <ul><li>- [ ] incomplete</li></ul> | rough draft Component diagram 1X |  |  | Owen |
 | <ul><li>- [ ] incomplete</li></ul> | rough draft Deployment diagram 1X |  | | Owen |
 
