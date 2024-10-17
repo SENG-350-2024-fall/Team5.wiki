@@ -13,8 +13,8 @@
 | <ul><li>- [x] complete</li></ul> | rough draft DFD LV 1 1X | dfd 1 in progress. Need to check for consistency across diagrams | October 8, 2024 | Julian |
 | <ul><li>- [x] complete</li></ul> | rough draft ERD diagram 1X | created rough draft for ERD diagram with no textual description yet | October 8, 2024 | Aidan |
 | <ul><li>- [x] complete</li></ul> | ERD diagram finished with textual description 1X | wrote textual description | October 12, 2024 | Aidan |
-| <ul><li>- [ ] incomplete</li></ul> | rough draft Component diagram 1X |  |  | Owen |
-| <ul><li>- [ ] incomplete</li></ul> | rough draft Deployment diagram 1X |  | | Owen |
+| <ul><li>- [x] complete</li></ul> | rough draft Component diagram 1X | Uploaded diagram. Need to add description. | October 16, 2024 | Owen |
+| <ul><li>- [x] complete</li></ul> | rough draft Deployment diagram 1X | Uploaded diagram. Need to add description. | October 16, 2024 | Owen |
 
 # Diagrams:
 #### [Class Model](https://github.com/SENG-350-2024-fall/Team5/wiki/Class-Model)
