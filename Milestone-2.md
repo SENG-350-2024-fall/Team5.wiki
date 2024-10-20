@@ -40,3 +40,4 @@
 |------|--------|
 | Oct 1, 2024 |Lab session: <ul><li>Discuss issues with previous work for our milestone 2</li><li>Create Class Diagram to better understand the system</li><li>Divided up workload for milestone two</li></ul> |
 | Oct 8, 2024 |Lab session: <ul><li>Worked on our assigned diagrams</li><li>Discussed how we should format prototype by using our rough draft  diagrams</li><li>began the make the interfaces for our project</li><li>formatting decisions: UPPERCASE for globals and type names; camocase otherwise</li></ul> |
+| Oct 15, 2024 |Lab Session: <ul><li>Worked on Programming</li><li>followed up on current status of diagrams (assessment and critique)</li><li>attendance: Owen, Aiden, Nolan</li></ul> |
