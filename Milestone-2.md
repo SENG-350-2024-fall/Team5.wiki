@@ -15,7 +15,7 @@
 | <ul><li>- [x] complete</li></ul> | ERD diagram finished with textual description 1X | wrote textual description | October 12, 2024 | Aidan |
 | <ul><li>- [x] complete</li></ul> | Component diagram 1X | Uploaded diagram. Need to add description. | October 16, 2024 | Owen |
 | <ul><li>- [x] complete</li></ul> | Deployment diagram 1X | Uploaded diagram. Need to add description. | October 16, 2024 | Owen |
-| <ul><li>- [ ] incomplete</li></ul> | Milestone 2 Code | | | All |
+| <ul><li>- [x] complete</li></ul> | Milestone 2 Code | Completed the planning of the code, with stubs implemented where needed | October 20, 2024 | All |
 
 
 # Diagrams:
@@ -26,7 +26,7 @@
 #### [State Models](https://github.com/SENG-350-2024-fall/Team5/wiki/State-Model)
 #### [Data Flow Models](https://github.com/SENG-350-2024-fall/Team5/wiki/Data-Flow-Model)
 #### [Entity Relationship Model](https://github.com/SENG-350-2024-fall/Team5/wiki/Entity-Relationship-Model)
-#### [Component Model]()
+#### [Component Model](https://github.com/SENG-350-2024-fall/Team5/wiki/Component-Model)
 #### [Deployment Model]()
 
 
