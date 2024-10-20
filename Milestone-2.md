@@ -12,7 +12,7 @@
 | <ul><li>- [x] complete</li></ul> | DFD LV 0 1X | dfd 0/context complete | October 8, 2024 | Julian |
 | <ul><li>- [x] complete</li></ul> | DFD LV 1 1X | dfd 1 in progress. Need to check for consistency across diagrams | October 8, 2024 | Julian |
 | <ul><li>- [x] complete</li></ul> | ERD diagram 1X | created rough draft for ERD diagram with no textual description yet | October 8, 2024 | Aidan |
-| <ul><li>- [x] complete</li></ul> | ERD diagram finished with textual description 1X | wrote textual description | October 12, 2024 | Aidan |
+| <ul><li>- [x] complete</li></ul> | ERD diagram 1X | ERD diagram finished with textual description | October 12, 2024 | Aidan |
 | <ul><li>- [x] complete</li></ul> | Component diagram 1X | Uploaded diagram. Need to add description. | October 16, 2024 | Owen |
 | <ul><li>- [x] complete</li></ul> | Deployment diagram 1X | Uploaded diagram. Need to add description. | October 16, 2024 | Owen |
 | <ul><li>- [x] complete</li></ul> | Milestone 2 Code | Completed the planning of the code, with stubs implemented where needed | October 20, 2024 | All |
