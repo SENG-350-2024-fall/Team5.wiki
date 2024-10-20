@@ -27,7 +27,7 @@
 #### [Data Flow Models](https://github.com/SENG-350-2024-fall/Team5/wiki/Data-Flow-Model)
 #### [Entity Relationship Model](https://github.com/SENG-350-2024-fall/Team5/wiki/Entity-Relationship-Model)
 #### [Component Model](https://github.com/SENG-350-2024-fall/Team5/wiki/Component-Model)
-#### [Deployment Model]()
+#### [Deployment Model](https://github.com/SENG-350-2024-fall/Team5/wiki/Deployment-Model)
 
 
 # Modifications to previous work:
