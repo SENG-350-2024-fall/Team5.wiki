@@ -4,7 +4,7 @@
 |------|--------|--------|--------|--------|
 | <ul><li>- [x] complete</li></ul> | Complete Wiki page version | added the basic fields required for the wiki page for Milestone 2, including modifications, assigning work, and logging | October 20, 2024 | Muntaj |
 | <ul><li>- [x] complete</li></ul> | Complete Class Diagram | added the class diagram for our system, which indicates how the classes will communicate and inheritance will work with multiplicity | October 1, 2024 | All |
-| <ul><li>- [x] complete</li></ul> | rough draft Collab diagram 1X | created rough draft for collab diagram with no textual description yet | October 7, 2024 | Aidan |
+| <ul><li>- [x] complete</li></ul> | Collab diagram 1X | created rough draft for collab diagram with no textual description yet | October 7, 2024 | Aidan |
 | <ul><li>- [x] complete</li></ul> | Collab diagram  1X | Finished collab diagram with textual description | October 12, 2024 | Aidan |
 | <ul><li>- [x] complete</li></ul> | sequence diagram 5x | created rough draft of all 5 sequence diagrams | October 8, 2024 | Nolan |
 | <ul><li>- [x] complete</li></ul> | activity diagram 1X (swim lanes)| created rough draft of swimlane | October 8, 2024 | Nolan |
