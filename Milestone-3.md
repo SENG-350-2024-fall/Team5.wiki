@@ -2,7 +2,7 @@
 
 | completion status | what needs to be done | description | Last Updated | assigned |
 |------|--------|--------|--------|--------|
-| <ul><li>- [x] complete</li></ul> | Make Wiki page version | added the basic fields required for the wiki page for Milestone 3, including modifications, assigning work, and logging | October 22, 2024 | Muntaj |
+| <ul><li>- [ ] incomplete</li></ul> | Make Wiki page version | added the basic fields required for the wiki page for Milestone 3, including modifications, assigning work, and logging | October 22, 2024 | Muntaj |
 
 
 
@@ -20,4 +20,4 @@
 # Logging:
 | Date | Purpose |
 |------|--------|
-| |<ul><li></li></ul> |
+| October 22, 2024 |lab: <ul><li>Demo milestone 2 completion</li><li>Discuss Issues with previous work milestone 2 and milestone 1</li><li>Discuss Milestone 3 workload distribution</li><li>Attendance: Aidan, Owen, Muntaj, Nolan </li></ul> |
