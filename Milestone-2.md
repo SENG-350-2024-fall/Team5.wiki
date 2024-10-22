@@ -17,6 +17,7 @@
 | <ul><li>- [x] complete</li></ul> | Deployment diagram 1X | Uploaded finalized diagram and textual description | October 16, 2024 | Owen |
 | <ul><li>- [x] complete</li></ul> | Milestone 2 Code | Completed the planning of the code, with stubs implemented where needed | October 20, 2024 | All |
 | <ul><li>- [x] complete</li></ul> | Milestone 2 Code | Setup NodeJS, Tailwind, CSS, Typsescript, Prisma, and Prettier | October 20, 2024 | Aidan |
+| <ul><li>- [x] complete</li></ul> | Milestone 2 Code | Created Page layouts, folder structures and some interfaces and started controller for Triage Application | October 20, 2024 | Aidan |
 
 
 # Diagrams:
