@@ -7,7 +7,9 @@
 
 
 # subwikis:
-#### [subwiki]()
+#### [Incremental Construction](https://github.com/SENG-350-2024-fall/Team5/wiki/Incremental-Construction)
+#### [Architecture Tactics](https://github.com/SENG-350-2024-fall/Team5/wiki/Architecture-Tactics-‐-Availability)
+#### [Design Patterns](https://github.com/SENG-350-2024-fall/Team5/wiki/Design-Patterns)
 
 
 # Modifications to previous work:
