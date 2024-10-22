@@ -6,7 +6,7 @@
 
 #### Milestone 2 achievement 
 * Complete all diagrams 
-* coded login page
+* Coded login page
 * Some of the class diagram method implemented 
 
 # [Milestone 3:](https://github.com/SENG-350-2024-fall/Team5/wiki/Milestone-3)
