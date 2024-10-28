@@ -3,24 +3,27 @@ For your project, identify and plan at least five design patterns in your design
 
 
 
-Observer Pattern - For Patient Notifications
+**Observer Pattern - For Patient Notifications**
 Use case: Notify the patient about their triage status or when it’s time to visit the ED. The system automatically notifies patients when updates occur.
 Why: The observer pattern fits because it allows the system to monitor changes to a patient's triage status. When an update happens (like their position in the triage order), the system notifies observers (patients) automatically.
 
-Factory Method Pattern - For Creating Different Triage Applications
+**Factory Method Pattern - For Creating Different Triage Applications**
 Use case: When patients fill in their triage application, they may have different needs based on symptoms, severity, or types of care required (ER vs. GP).
 Why: The factory method can create specific types of triage applications based on different patient symptoms and their needs. It encapsulates the creation logic and allows the system to generate tailored applications for virtual vs. in-person triage.
 
-Strategy Pattern - For Determining Patient's Course of Action After Triage
+**Strategy Pattern - For Determining Patient's Course of Action After Triage**
 Use case: The system decides whether a patient should visit the ED, go to a GP, take over-the-counter medication, or contact a hotline based on their triage result.
 Why: Strategy allows different algorithms (i.e., ED visit, GP visit, home care) to be selected dynamically depending on the patient's triage outcome. Each of these decisions can be represented as a different strategy.
 
-State Pattern - For Managing Triage Application States
+**State Pattern - For Managing Triage Application States**
 Use case: The triage application moves through different states: created, submitted, reviewed, updated, and resolved (or deleted). The nurse can also change its state manually.
 Why: The state pattern models the lifecycle of a triage application, where its behavior depends on its current state. For example, it behaves differently when submitted versus when reviewed by a nurse or when in the waiting state for a patient to be called.
 
- Facade Pattern - For Interfacing with Databases (Customer Info and Triage Applications)
+**Facade Pattern - For Interfacing with Databases (Customer Info and Triage Applications)**
 Use case: The system interacts with multiple databases to handle patient information, triage records, and status updates.
 Why: A facade pattern can simplify the complex interactions between the system and its underlying databases. This allows the triage system to perform tasks like fetching or updating records through a single interface, hiding the complexity of various database queries.
 
-Singleton for database
+Singleton - For database
+Use Case: When interacting with the app there needs to be a connection made to the app's database for use of login, registration, triage application creating, deletion, and notifications. 
+Why: Only want one object interacting with the database at a time per use. Also don't want the object reconnecting and disconnecting from the database every time it makes a new call as this would put unnecessary strain on the database. 
+
