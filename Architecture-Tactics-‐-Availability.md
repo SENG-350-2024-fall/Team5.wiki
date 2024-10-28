@@ -7,6 +7,11 @@ Work through the checklist to decide how to address your system's quality attrib
 
 # Architecture Tactics:
 (2) the architecture tactic you selected
+* TimeStamp: Used for logging when triage applications were submitted
+* Condition Monitoring: For example: Checking for login credentials being correct 
+* Exception Detection: When conditions aren't met exceptions will be thrown and therefore need to be handled
+* Ping: Will ping hospitals, requesting for updates on wait times periodically
+* Exception Prevention: Input options for symptom body location will be a drop-down option meaning no wrong inputs can be made, resulting in exception prevention. 
 
 # Design Manifestation:
 (3) how this tactic is manifested in your design
