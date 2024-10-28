@@ -23,7 +23,7 @@ Why: The state pattern models the lifecycle of a triage application, where its b
 Use case: The system interacts with multiple databases to handle patient information, triage records, and status updates.
 Why: A facade pattern can simplify the complex interactions between the system and its underlying databases. This allows the triage system to perform tasks like fetching or updating records through a single interface, hiding the complexity of various database queries.
 
-Singleton - For database
+**Singleton - For database**
 Use Case: When interacting with the app there needs to be a connection made to the app's database for use of login, registration, triage application creating, deletion, and notifications. 
 Why: Only want one object interacting with the database at a time per use. Also don't want the object reconnecting and disconnecting from the database every time it makes a new call as this would put unnecessary strain on the database. 
 
