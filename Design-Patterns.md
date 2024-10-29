@@ -27,3 +27,11 @@ _Why: _A facade pattern can simplify the complex interactions between the system
 _Use Case:_ When interacting with the app there needs to be a connection made to the app's database for use of login, registration, triage application creating, deletion, and notifications. 
 _Why:_ Only want one object interacting with the database at a time per use. Also don't want the object reconnecting and disconnecting from the database every time it makes a new call as this would put unnecessary strain on the database. 
 
+
+The **TriageController class** provides a simplified interface to interact with various operations on TriageApplication and its related entities (like symptoms). It aggregates and manages complex logic associated with reading, creating, updating, and deleting data in one place, giving a single entry point to interact with TriageApplication objects.
+
+**Characteristics of the Facade Pattern in This Code:**
+Simplified Interface: The TriageController organizes multiple complex operations into a set of cohesive, higher-level methods (getTriageApplicationById, createTriageApplication, updateSymptom, etc.) for managing TriageApplication objects and related data.
+**Encapsulation of Complexity:** It hides the intricacies of data access (such as loading and writing to JSON files) and manages the internal details. Other parts of the system can use TriageController without worrying about how the data is stored or accessed.
+While the TriageController also centralizes data-related operations like the Repository Pattern, its focus on offering a straightforward API for multiple operations aligns more with the Facade Pattern.
+
