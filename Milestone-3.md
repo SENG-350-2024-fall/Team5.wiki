@@ -33,3 +33,4 @@
 | Date | Purpose |
 |------|--------|
 | October 22, 2024 |lab: <ul><li>Demo milestone 2 completion</li><li>Discuss Issues with previous work milestone 2 and milestone 1</li><li>Discuss Milestone 3 workload distribution</li><li>Attendance: Aidan, Owen, Muntaj, Nolan </li></ul> |
+| October 29, 2024 |lab: <ul><li>Discuss workload distribution</li><li>Begin working on individual components</li><li>Reflect on all patterns chosen</li><li>Attendance: All </li></ul> |
