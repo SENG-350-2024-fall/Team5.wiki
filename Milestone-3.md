@@ -3,6 +3,18 @@
 | completion status | what needs to be done | description | Last Updated | assigned |
 |------|--------|--------|--------|--------|
 | <ul><li>- [ ] incomplete</li></ul> | Make Wiki page version | added the basic fields required for the wiki page for Milestone 3, including modifications, assigning work, and logging | October 22, 2024 | Muntaj |
+| <ul><li>- [ ] incomplete</li></ul> | Setup up database JSON files |  |  |  |
+| <ul><li>- [ ] incomplete</li></ul> | Assign roles and design patterns |  |  |  |
+| <ul><li>- [ ] incomplete</li></ul> | begin creating typescript patterns |  |  |  |
+| <ul><li>- [ ] incomplete</li></ul> | decide code testing method (CMD interface) |  |  |  |
+| <ul><li>- [ ] incomplete</li></ul> |  |  |  |  |
+| <ul><li>- [ ] incomplete</li></ul> |  |  |  |  |
+
+
+
+
+
+
 
 
 
