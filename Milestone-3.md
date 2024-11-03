@@ -2,13 +2,20 @@
 
 | completion status | what needs to be done | description | Last Updated | assigned |
 |------|--------|--------|--------|--------|
-| <ul><li>- [ ] incomplete</li></ul> | Make Wiki page version | added the basic fields required for the wiki page for Milestone 3, including modifications, assigning work, and logging | October 22, 2024 | Muntaj |
-| <ul><li>- [ ] incomplete</li></ul> | Setup up database JSON files |  |  |  |
-| <ul><li>- [ ] incomplete</li></ul> | Assign roles and design patterns |  |  |  |
-| <ul><li>- [ ] incomplete</li></ul> | begin creating typescript patterns |  |  |  |
-| <ul><li>- [ ] incomplete</li></ul> | decide code testing method (CMD interface) |  |  |  |
-| <ul><li>- [ ] incomplete</li></ul> |  |  |  |  |
-| <ul><li>- [ ] incomplete</li></ul> |  |  |  |  |
+| <ul><li>- [ ] complete</li></ul> | Make Wiki page version | added the basic fields required for the wiki page for Milestone 3, including modifications, assigning work, and logging | October 22, 2024 | Muntaj |
+| <ul><li>- [ ] complete</li></ul> | add to wiki page milestone 3 todo list | added multiple todos to milestone 3 todo list| November 3, 2024 | Aidan |
+| <ul><li>- [x] complete</li></ul> | Setup up database JSON files | made JSON files for Login Patients and Triage Applications (Triage applications and symptoms) | November, 1, 2024 | Aidan |
+| <ul><li>- [ ] complete</li></ul> | Setup up database JSON files | made JSON files for Office and Health Care Workers |  |  |
+| <ul><li>- [x] complete</li></ul> | Create TriageApplication Controller and setup tests for it | Implemented Facade pattern for TriageApplication Controller and created test cases showcasing it working | November, 1, 2024 | Aidan |
+| <ul><li>- [x] complete</li></ul> | Singleton pattern | Setup singleton pattern using prisma | November, 1, 2024 | Aidan |
+| <ul><li>- [x] complete</li></ul> | create Global constants | created global variables for Symnptom Body locations, triage application status default and starting TID, PID and SID | October, 28, 2024 | Aidan |
+| <ul><li>- [x] complete</li></ul> | Create helper functions for reading and writing to JSON files | made helper functions for reading from JSON files and writing to them | November, 1, 2024 | Aidan |
+| <ul><li>- [x] complete</li></ul> | Write Design patterns descriptions for Facade and Singleton | Did this in wiki | November, 3, 2024 | Aidan |
+| <ul><li>- [x] complete</li></ul> | Come up with design patterns and availability tactics we want to use | did this as a group | October 22, 2024 | All|
+| <ul><li>- [ ] complete</li></ul> | Create Login Controller |  |  |  |
+| <ul><li>- [ ] complete</li></ul> | Create Registration Controller |  |  |  |
+| <ul><li>- [ ] complete</li></ul> | First creation of Home page |  |  |  |
+| <ul><li>- [ ] complete</li></ul> | Implement availability tactics |  |  |  |
 
 
 
