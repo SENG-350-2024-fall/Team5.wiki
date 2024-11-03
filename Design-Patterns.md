@@ -26,7 +26,8 @@ _Why: _A facade pattern can simplify the complex interactions between the system
 **Singleton - For database**
 _Use Case:_ When interacting with the app there needs to be a connection made to the app's database for use of login, registration, triage application creating, deletion, and notifications. 
 _Why:_ Only want one object interacting with the database at a time per use. Also don't want the object reconnecting and disconnecting from the database every time it makes a new call as this would put unnecessary strain on the database. 
-
+**Characteristics of the Singleton Pattern in This Code:**
+If we were to implement a database for this project we chose Prisma to be used as our ORM. The Prisma Client object would be used to interact with the SQL database. Because it needs to establish a connection with the database when created we want to make sure it follows a singleton design pattern. This way, the database would not be overwhelmed with connections every time a query call is needed, nor would it need to disconnect every time a query is completed. As well, when running the application, we would only want one instance of the Prisma client created per user, therefore the singleton pattern also helps with that. In the code, the singleton pattern is created, however, the code is commented out as Prisma is not used in this project because we are just mocking the database using JSON files as requested by the professor. 
 
 The **TriageController class** provides a simplified interface to interact with various operations on TriageApplication and its related entities (like symptoms). It aggregates and manages complex logic associated with reading, creating, updating, and deleting data in one place, giving a single entry point to interact with TriageApplication objects.
 
