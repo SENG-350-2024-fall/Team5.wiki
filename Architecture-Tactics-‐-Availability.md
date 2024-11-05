@@ -61,16 +61,8 @@ Work through the checklist to decide how to address your system's quality attrib
 
 ## 1. TimeStamp
 - **Implementation**: Each triage application includes a timestamp to log when it was submitted.
-- **Code Example**: In the `server.js` file, the timestamp is added when creating a new triage object:
-    ```javascript
-    const triageObject = {
-        name: newData.name,
-        symptoms: newData.symptoms,
-        severity: newData.severity,
-        hasAllergies: newData.hasAllergies,
-        timestamp: newData.timestamp // Add the timestamp field
-    };
-    ```
+- **Code Example**: In the `triageApplication.ts` interface file, the timestamp is added when creating a new triage object:
+![Screenshot 2024-11-04 205134](https://github.com/user-attachments/assets/28aeaed3-eeef-4ac6-a9f1-25d1994a15d0)
 - **Impact**: This provides a historical record of when applications were submitted, aiding in tracking and management.
 
 ## 2. Condition Monitoring
