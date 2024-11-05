@@ -19,8 +19,8 @@
 | <ul><li>- [x] In Progress</li></ul> | CreateTriage Page | Developed the form for entering patient information and symptoms | October 31, 2024 | Muntaj 
 | <ul><li>- [x] In Progress</li></ul> | UpdateTriage Page | Implemented functionality to update existing triage applications | November 2, 2024 | Muntaj
 | <ul><li>- [x] In Progress</li></ul> | getTreatment | function to decide a patient's course of action based on their triage application | November 4, 2024 | Julian 
-| <ul><li>- [x] complete</li></ul> | Implemented Notification Controller using the Observer Pattern | See Code | November, 4, 2024 | Owen |
-| <ul><li>- [x] complete</li></ul> | Availability Tactic: Ping | See Notification Controller in Code | November, 2, 2024 | Owen |
+| <ul><li>- [x] complete</li></ul> | Implemented Notification Controller using the Observer Pattern | See Code | November 4, 2024 | Owen |
+| <ul><li>- [x] complete</li></ul> | Availability Tactic: Ping | See Notification Controller in Code | November 2, 2024 | Owen |
 
 
 
@@ -39,7 +39,7 @@
 # Modifications to previous work:
 | Date | Change |
 |------|--------|
-| |<ul><li></li></ul>|
+| November 4, 2024|Updated Component Diagram|
 
 # Logging:
 | Date | Purpose |
