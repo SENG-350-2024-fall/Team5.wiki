@@ -35,9 +35,13 @@ Simplified Interface: The TriageController organizes multiple complex operations
 While the TriageController also centralizes data-related operations like the Repository Pattern, its focus on offering a straightforward API for multiple operations aligns more with the Facade Pattern.
 
 **Observer - For Notification System**
+
 _Use Case:_ Patients need to be notified of changes made to their triage application in the application database, which determines when they can come to the emergency department. Additionally, patients need to be notified of the current emegernecy department load status wait time. 
+
 _Why:_ Patients (observers) must be updated asynchronously on changes made to their triage application (observable) status in the database asynchronously. All patients must receive the same update when their is a change in the ED load time from the external service.
+
+The **NotificationController class** defines how triage notifications (observables) are contruscted to be sent to users (observers) when there are changes to their application status or ED wait time. The class implements observer and observable interfaces, which are used to create notification receiver lists, add observers to these lists, and notify them of relevant updates.
  
-**Characteristics of the Singleton Pattern in This Code:**
+**Characteristics of the Observer Pattern in this code:**
  
 
