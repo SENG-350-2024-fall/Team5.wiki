@@ -14,6 +14,9 @@ _Why:_ The factory method can create specific types of triage applications based
 **Strategy Pattern - For Determining Patient's Course of Action After Triage**
 _Use case:_ The system decides whether a patient should visit the ED, go to a GP, take over-the-counter medication, or contact a hotline based on their triage result.
 _Why:_ Strategy allows different algorithms (i.e., ED visit, GP visit, home care) to be selected dynamically depending on the patient's triage outcome. Each of these decisions can be represented as a different strategy.
+_Implementation Overview:_
+- The application determines a patient's course of action for treatment based on the submitted triage application.
+- Can be determined by things such as pain level and location.
 
 **State Pattern - For Managing Triage Application States** [Muntaj]
 _Use case:_ The triage application moves through different states: created, submitted, reviewed, updated, and resolved (or deleted). The nurse can also change its state manually.
