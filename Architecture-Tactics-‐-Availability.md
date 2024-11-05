@@ -58,7 +58,6 @@ Work through the checklist to decide how to address your system's quality attrib
 
 # Design Manifestation:
 (3) how this tactic is manifested in your design
-# Availability Tactics in Medical Triage Application
 
 ## 1. TimeStamp
 - **Implementation**: Each triage application includes a timestamp to log when it was submitted.
