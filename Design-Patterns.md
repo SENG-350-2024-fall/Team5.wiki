@@ -15,9 +15,14 @@ _Why:_ The factory method can create specific types of triage applications based
 _Use case:_ The system decides whether a patient should visit the ED, go to a GP, take over-the-counter medication, or contact a hotline based on their triage result.
 _Why:_ Strategy allows different algorithms (i.e., ED visit, GP visit, home care) to be selected dynamically depending on the patient's triage outcome. Each of these decisions can be represented as a different strategy.
 
-**State Pattern - For Managing Triage Application States**
+**State Pattern - For Managing Triage Application States** [Muntaj]
 _Use case:_ The triage application moves through different states: created, submitted, reviewed, updated, and resolved (or deleted). The nurse can also change its state manually.
 _Why:_ The state pattern models the lifecycle of a triage application, where its behavior depends on its current state. For example, it behaves differently when submitted versus when reviewed by a nurse or when in the waiting state for a patient to be called.
+_Implementation Overview:_
+The implementation of the State Pattern in the triage application can be seen through the use of JavaScript functions that manage state transitions. For example:
+- When the user fills out their symptoms and severity and clicks "Next," the application transitions from the "step-1" state to "step-2."
+- Similarly, clicking "Next" again will move the application to "step-3," indicating that the user is ready to submit their application.
+- Each state is represented in the HTML structure, where only the current active state is displayed to the user, while others remain hidden. 
 
 
 **Singleton - For database**
