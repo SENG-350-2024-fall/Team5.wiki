@@ -5,7 +5,6 @@
 | <ul><li>- [x] complete</li></ul> | Make Wiki page version | added the basic fields required for the wiki page for Milestone 3, including modifications, assigning work, and logging | October 22, 2024 | Muntaj |
 | <ul><li>- [x] complete</li></ul> | add to wiki page milestone 3 todo list | added multiple todos to milestone 3 todo list| November 3, 2024 | Aidan |
 | <ul><li>- [x] complete</li></ul> | Setup up database JSON files | made JSON files for Login Patients and Triage Applications (Triage applications and symptoms) | November, 1, 2024 | Aidan |
-| <ul><li>- [ ] complete</li></ul> | Setup up database JSON files | made JSON files for Office and Health Care Workers |  |  |
 | <ul><li>- [x] complete</li></ul> | Create TriageApplication Controller and setup tests for it | Implemented Facade pattern for TriageApplication Controller and created test cases showcasing it working | November, 1, 2024 | Aidan |
 | <ul><li>- [x] complete</li></ul> | Singleton pattern | Setup singleton pattern using prisma | November, 1, 2024 | Aidan |
 | <ul><li>- [x] complete</li></ul> | Basic login page | Setup Basic login logic frontend | October, 24, 2024 | Aidan |
