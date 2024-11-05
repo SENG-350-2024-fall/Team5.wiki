@@ -39,7 +39,7 @@
 # Modifications to previous work:
 | Date | Change |
 |------|--------|
-| November 4, 2024|Updated Component Diagram|
+| November 4, 2024|Updated Component Diagram -> changed how Notification System interacts with patient and triage databases|
 
 # Logging:
 | Date | Purpose |
