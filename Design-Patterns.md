@@ -33,9 +33,9 @@ If we were to implement a database for this project we chose Prisma to be used a
 
 **Facade Pattern - For Interfacing with Databases (Customer Info and Triage Applications)**
 
-_Use case: _The system interacts with multiple databases to handle patient information, triage records, and status updates.
+_Use case:_ The system interacts with multiple databases to handle patient information, triage records, and status updates.
 
-_Why: _A facade pattern can simplify the complex interactions between the system and its underlying databases. This allows the triage system to perform tasks like fetching or updating records through a single interface, hiding the complexity of various database queries.
+_Why:_ A facade pattern can simplify the complex interactions between the system and its underlying databases. This allows the triage system to perform tasks like fetching or updating records through a single interface, hiding the complexity of various database queries.
 
 The **TriageController class** provides a simplified interface to interact with various operations on TriageApplication and its related entities (like symptoms). It aggregates and manages complex logic associated with reading, creating, updating, and deleting data in one place, giving a single entry point to interact with TriageApplication objects.
 
@@ -45,7 +45,7 @@ Simplified Interface: The TriageController organizes multiple complex operations
 **Encapsulation of Complexity:** It hides the intricacies of data access (such as loading and writing to JSON files) and manages the internal details. Other parts of the system can use TriageController without worrying about how the data is stored or accessed.
 While the TriageController also centralizes data-related operations like the Repository Pattern, its focus on offering a straightforward API for multiple operations aligns more with the Facade Pattern.
 
-**Observer - For Notification System**
+**Observer Pattern - For Notification System**
 
 _Use Case:_ Patients need to be notified of changes made to their triage application in the application database, which determines when they can come to the emergency department. Additionally, patients need to be notified of the current emegernecy department load status wait time. 
 
