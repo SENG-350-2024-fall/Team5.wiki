@@ -5,7 +5,7 @@ _Implementation Overview:_
 - The application determines a patient's course of action for treatment based on the submitted triage application.
 - Can be determined by things such as pain level and location.
 
-**State Pattern - For Managing Triage Application States** [Muntaj]
+**State Pattern - For Managing Triage Application States** 
 _Use case:_ The triage application moves through different states: created, submitted, reviewed, updated, and resolved (or deleted). The nurse can also change its state manually.
 _Why:_ The state pattern models the lifecycle of a triage application, where its behavior depends on its current state. For example, it behaves differently when submitted versus when reviewed by a nurse or when in the waiting state for a patient to be called.
 _Implementation Overview:_
