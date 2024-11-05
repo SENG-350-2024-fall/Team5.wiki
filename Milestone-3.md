@@ -14,8 +14,11 @@
 | <ul><li>- [x] complete</li></ul> | Come up with design patterns and availability tactics we want to use | did this as a group | October 22, 2024 | All|
 | <ul><li>- [ ] complete</li></ul> | Create Login Controller |  |  |  |
 | <ul><li>- [ ] complete</li></ul> | Create Registration Controller |  |  |  |
-| <ul><li>- [ ] complete</li></ul> | First creation of Home page |  |  |  |
-| <ul><li>- [ ] complete</li></ul> | Implement availability tactics |  |  |  |
+| <ul><li>- [x] complete</li></ul> | First creation of Home page | Created basic home page with focus on user friendliness | October 30, 2024 | Muntaj |
+| <ul><li>- [x] complete</li></ul> | Implement availability tactics | implemented availability tactics into front and back end | November 4, 2024 | Muntaj |
+| <ul><li>- [x] In Progress</li></ul> | CreateTriage Page | Developed the form for entering patient information and symptoms | October 31, 2024 | Muntaj 
+| <ul><li>- [x] In Progress</li></ul> | UpdateTriage Page | Implemented functionality to update existing triage applications | November 2, 2024 | Muntaj 
+
 
 
 
@@ -41,3 +44,4 @@
 |------|--------|
 | October 22, 2024 |lab: <ul><li>Demo milestone 2 completion</li><li>Discuss Issues with previous work milestone 2 and milestone 1</li><li>Discuss Milestone 3 workload distribution</li><li>Attendance: Aidan, Owen, Muntaj, Nolan </li></ul> |
 | October 29, 2024 |lab: <ul><li>Discuss workload distribution</li><li>Begin working on individual components</li><li>Reflect on all patterns chosen</li><li>Attendance: All </li></ul> |
+| November 2, 2024 | Virtual Meeting: <ul><li>Discussed integration of individual components</li><li>Checked on progress to ensure everyone is on pace</li><li>Attendance: Muntaj, Owen, Julian</li></ul> |
