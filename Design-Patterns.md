@@ -38,10 +38,16 @@ While the TriageController also centralizes data-related operations like the Rep
 
 _Use Case:_ Patients need to be notified of changes made to their triage application in the application database, which determines when they can come to the emergency department. Additionally, patients need to be notified of the current emegernecy department load status wait time. 
 
-_Why:_ Patients (observers) must be updated asynchronously on changes made to their triage application (observable) status in the database asynchronously. All patients must receive the same update when their is a change in the ED load time from the external service.
+_Why:_ Patients (observers) must be updated asynchronously on changes made to their triage application (observable) status in the database. All patients must receive the same update when their is a change in the ED load time from the external service.
 
-The **NotificationController class** defines how triage notifications (observables) are contruscted to be sent to users (observers) when there are changes to their application status or ED wait time. The class implements observer and observable interfaces, which are used to create notification receiver lists, add observers to these lists, and notify them of relevant updates.
+The **NotificationController class** defines how triage notifications (observables) are contructed to be sent to users (observers) when there are changes to their application status or ED wait time. The class implements observer and observable interfaces, which are used to create notification receiver lists, add observers to these lists, and notify them of relevant updates.
  
 **Characteristics of the Observer Pattern in this code:**
- 
+The TriageNotification class implements the observable interface through the following functions:
+* setNotification(): When the triage status of an application is changed, all observer objects in the observer list will be notified.
+* addObserver(): Adds a unique observer object to the observer list. 
+* deleteObserver(): Removes a specifiedd observer object from the observer list.
+* notifyObserver(): Sends update notifications to all observers in the list.
+The TriageNotification class also implements ping() as an availibility tactic to simulate status requests from an external emergency department service. The NotificationDisplay class implements the observer interface by initializing an observer constructor that stores parsed user data from the registration database. It also includes an update() method, which retrieves data from the triage database and generates a notification to be displayed to each user based on the current triage status.
+
 
