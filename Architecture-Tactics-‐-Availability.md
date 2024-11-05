@@ -114,7 +114,7 @@ Work through the checklist to decide how to address your system's quality attrib
 # Testing:
 (4) how you plan to test whether your quality attribute objective will be met
 
-To ensure that the quality attribute objectives for availability in the medical triage application are met, we will implement a comprehensive testing strategy that prioritizes holistic testing and User Acceptance Testing (UAT). Here’s how we plan to approach it:
+To ensure that the quality attribute objectives for availability in the medical triage application are met, we will implement a comprehensive testing strategy that prioritizes holistic testing and User Acceptance Testing (UAT). Here’s how we plan to approach it (including future testing possibilities):
 
 ## 1. Holistic Testing
 
