@@ -92,6 +92,17 @@ Work through the checklist to decide how to address your system's quality attrib
 - **Impact**: This allows the application to respond appropriately when operations fail due to missing or incorrect data.
 
 ## 4. Ping
+- **Implementation**: Function operates at a periodic interval of 5 seconds, generating and printing a simulated random Emergency Department (ED) load wait time to the terminal. 
+- **Code Example**: 
+    ```typescript
+    public ping() {
+      setInterval(() => {
+        const waitTime = Math.floor(Math.random() * 3) + 1;
+        console.log(`Current ED wait time is approximately ${waitTime} hour(s).`);
+      }, 5 * 1000);
+    }
+    ```
+- **Impact**: Simulates sending periodic ping requests to the ED load status external service, checking that it works by retrieving load status data.
 
 ## 5. Exception Prevention
 - **Implementation**: Input fields for symptoms and conditions use drop-down selections where possible to prevent incorrect data entry.
