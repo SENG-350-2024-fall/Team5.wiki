@@ -34,3 +34,10 @@ Simplified Interface: The TriageController organizes multiple complex operations
 **Encapsulation of Complexity:** It hides the intricacies of data access (such as loading and writing to JSON files) and manages the internal details. Other parts of the system can use TriageController without worrying about how the data is stored or accessed.
 While the TriageController also centralizes data-related operations like the Repository Pattern, its focus on offering a straightforward API for multiple operations aligns more with the Facade Pattern.
 
+**Observer - For Notification System**
+_Use Case:_ Patients need to be notified of changes made to their triage application in the application database, which determines when they can come to the emergency department. Additionally, patients need to be notified of the current emegernecy department load status wait time. 
+_Why:_ Patients (observers) must be updated asynchronously on changes made to their triage application (observable) status in the database asynchronously. All patients must receive the same update when their is a change in the ED load time from the external service.
+ 
+**Characteristics of the Singleton Pattern in This Code:**
+ 
+
