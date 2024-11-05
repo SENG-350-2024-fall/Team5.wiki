@@ -31,9 +31,11 @@
    - **Objective:** Update all project documentation to reflect changes made during Milestone 3.
    - **Deliverables:** Revised sections in the Wiki, including incremental construction goals, architectural tactics, design patterns, and any other relevant project changes.
 
-
-#### Milestone 3 achievement 
-
+#### Milestone 3 achievement
+* Implemented backend and frontend functionionality for application utilising design patterns
+* Included availability tactics in both the front and back end software
+* Created a webpage prototype
+ 
 
 # [Milestone 4:]()
 #### Milestone 4 goals:
