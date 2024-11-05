@@ -48,6 +48,7 @@ The TriageNotification class implements the observable interface through the fol
 * addObserver(): Adds a unique observer object to the observer list. 
 * deleteObserver(): Removes a specifiedd observer object from the observer list.
 * notifyObserver(): Sends update notifications to all observers in the list.
+
 The TriageNotification class also implements ping() as an availibility tactic to simulate status requests from an external emergency department service. The NotificationDisplay class implements the observer interface by initializing an observer constructor that stores parsed user data from the registration database. It also includes an update() method, which retrieves data from the triage database and generates a notification to be displayed to each user based on the current triage status.
 
 
