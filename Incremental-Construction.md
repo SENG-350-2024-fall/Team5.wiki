@@ -39,7 +39,6 @@
 
 # [Milestone 4:]()
 #### Milestone 4 goals:
-* something
-* another thing
+
 
 #### Milestone 4 achievement 
