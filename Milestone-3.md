@@ -8,6 +8,7 @@
 | <ul><li>- [ ] complete</li></ul> | Setup up database JSON files | made JSON files for Office and Health Care Workers |  |  |
 | <ul><li>- [x] complete</li></ul> | Create TriageApplication Controller and setup tests for it | Implemented Facade pattern for TriageApplication Controller and created test cases showcasing it working | November, 1, 2024 | Aidan |
 | <ul><li>- [x] complete</li></ul> | Singleton pattern | Setup singleton pattern using prisma | November, 1, 2024 | Aidan |
+| <ul><li>- [x] complete</li></ul> | Basic login page | Setup Basic login logic frontend | October, 24, 2024 | Aidan |
 | <ul><li>- [x] complete</li></ul> | create Global constants | created global variables for Symnptom Body locations, triage application status default and starting TID, PID and SID | October, 28, 2024 | Aidan |
 | <ul><li>- [x] complete</li></ul> | Create helper functions for reading and writing to JSON files | made helper functions for reading from JSON files and writing to them | November, 1, 2024 | Aidan |
 | <ul><li>- [x] complete</li></ul> | Write Design patterns descriptions for Facade and Singleton | Did this in wiki | November, 3, 2024 | Aidan |
