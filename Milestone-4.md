@@ -3,8 +3,10 @@
 | completion status | what needs to be done | description | Last Updated | assigned |
 |------|--------|--------|--------|--------|
 | <ul><li>- [ ] complete</li></ul> |  |  |  | |
-
-
+| <ul><li>- [ ] complete</li></ul> |  |  |  | |
+| <ul><li>- [ ] complete</li></ul> |  |  |  | |
+| <ul><li>- [ ] complete</li></ul> |  |  |  | |
+| <ul><li>- [ ] complete</li></ul> |  |  |  | |
 
 # subwikis:
 #### [Team 5 SAD](https://github.com/SENG-350-2024-fall/Team5/wiki/Team5-SAD)
