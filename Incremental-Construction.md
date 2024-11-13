@@ -39,6 +39,8 @@
 
 # [Milestone 4:](https://github.com/SENG-350-2024-fall/Team5/wiki/Milestone-4)
 #### Milestone 4 goals:
-
+* Create a comprehensive SAD for the triage application
+* Incorporate both the backend and frontend processes from Milestone 3 into a working prototype of the triage application
+* Update class diagrams/UML diagrams for prototype, explaining changes and feasibility in system descriptions
 
 #### Milestone 4 achievement 
