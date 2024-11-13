@@ -18,4 +18,5 @@
 | Date | Purpose |
 |------|--------|
 | November 12, 2024 | Virtual Meeting: <ul><li>Planned meeting for November 13 </li><li>Discussed/Brainstormed milestone 4 document package</li><li>Attendance: Nolan, Owen, Julian</li></ul> |
+| November 13, 2024 | Virtual Meeting: <ul><li>Discussed state of currently completed work</li><li>Discussed format and style of report document</li><li>Attendance: All</li></ul> |
 
