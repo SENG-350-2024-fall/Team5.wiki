@@ -25,7 +25,7 @@
 # Triage Application SAD
 
 SENG 350 T5
-Authors: (first last names)
+Authors: Owen de Groot, Aidan Watson, Muntaj Gill, Julian Lo, Nolan Curtis
 
 ## [READ ME (disclaimers)]()
 
