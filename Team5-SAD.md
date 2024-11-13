@@ -1,12 +1,14 @@
-<Insert Name of SAD>  
-<Insert Organization Name>  
-Software Architecture Document (SAD)  
-Content Owner: <Insert Name>  
+# Triage Application SAD
 
-Sections  
-[Documentation Roadmap and Overview](https://wiki.sei.cmu.edu/confluence/display/SAD/Documentation+Roadmap+and+Overview)  
-[Architecture Background](https://wiki.sei.cmu.edu/confluence/display/SAD/Architecture+Background)  
-[Views](https://wiki.sei.cmu.edu/confluence/display/SAD/Views)  
-[Mapping Between Views](https://wiki.sei.cmu.edu/confluence/display/SAD/Mapping+Between+Views)  
-[Referenced Materials](https://wiki.sei.cmu.edu/confluence/display/SAD/Referenced+Materials)  
-[Glossary and Acronyms](https://wiki.sei.cmu.edu/confluence/display/SAD/Glossary+and+Acronyms)  
+SENG 350 T5
+Authors: Owen de Groot, Aidan Watson, Muntaj Gill, Julian Lo, Nolan Curtis
+
+## [READ ME (disclaimers)]()
+
+## Contents
+1. [Documentation Roadmap and Overview]()
+2. [Architecture Background]()
+3. [Views]()
+4. [Mapping Between Views]()
+5. [Referenced Materials]()
+6. [Glossary and Acronyms]()
