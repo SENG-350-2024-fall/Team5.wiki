@@ -31,7 +31,7 @@ Authors: (first last names)
 
 ## Contents
 1. [Documentation Roadmap and Overview]()
-2. Architecture Background]()
+2. [Architecture Background]()
 3. [Views]()
 4. [Mapping Between Views]()
 5. [Referenced Materials]()
