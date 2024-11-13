@@ -12,8 +12,8 @@
 | <ul><li>- [x] complete</li></ul> | Create helper functions for reading and writing to JSON files | made helper functions for reading from JSON files and writing to them | November, 1, 2024 | Aidan |
 | <ul><li>- [x] complete</li></ul> | Write Design patterns descriptions for Facade and Singleton | Did this in wiki | November, 3, 2024 | Aidan |
 | <ul><li>- [x] complete</li></ul> | Come up with design patterns and availability tactics we want to use | did this as a group | October 22, 2024 | All|
-| <ul><li>- [ ] complete</li></ul> | Create Login Controller |  |  |  |
-| <ul><li>- [ ] complete</li></ul> | Create Registration Controller |  |  |  |
+| <ul><li>- [x] complete</li></ul> | Create Login Controller | Controller for login feature of application, including API's | October 30, 2024 | Nolan |
+| <ul><li>- [x] complete</li></ul> | Create Registration Controller | Controller for registration feature of application, including API's | October 30, 2024 | Nolan |
 | <ul><li>- [x] complete</li></ul> | First creation of Home page | Created basic home page with focus on user friendliness | October 30, 2024 | Muntaj |
 | <ul><li>- [x] complete</li></ul> | Implement availability tactics | implemented availability tactics into front and back end | November 4, 2024 | Muntaj |
 | <ul><li>- [x] In Progress</li></ul> | CreateTriage Page | Developed the form for entering patient information and symptoms | October 31, 2024 | Muntaj 
