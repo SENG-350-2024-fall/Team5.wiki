@@ -1,4 +1,9 @@
 *empty*
+
+Module View:  
+![classdiagram drawio](https://github.com/user-attachments/assets/1e9da19e-018a-406e-968d-77876c7d8359)
+
+
 C&C View:  
 ![revisedcomponent drawio](https://github.com/user-attachments/assets/c9ab997f-420c-4736-9f42-2ed66e7601e1)
 
