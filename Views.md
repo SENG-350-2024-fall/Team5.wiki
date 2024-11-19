@@ -144,7 +144,7 @@ This section highlights points where the system can be configured or extended.
 * Simulations showed that introducing a `Hotline Operator` reduces patient wait times by 25% compared to a direct patient-nurse interaction.
 * Testing with 1000 simultaneous patients confirmed the scalability of the `Triage 
 
-# **C&C View: ** 
+# C&C View: 
 ![revisedcomponent drawio](https://github.com/user-attachments/assets/c9ab997f-420c-4736-9f42-2ed66e7601e1)
 
 
