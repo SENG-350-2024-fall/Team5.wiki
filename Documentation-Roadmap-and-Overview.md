@@ -1,9 +1,8 @@
 ## Purpose and Scope of the SAD
+
 This wiki describes the architecture of the Mister Ed Triage System Application. The Triage Application is a digital web application that determines if users should visit an ER or pursue another course of action by completing a virtual triage. The Triage System is a TypeScript application that contains over 20 TypeScript source files for back-end processing and utilizes 4 HTML files for the front-end user interface. It uses web services to interact with external services, such as Google Maps, MFA providers and provincial health records.  
 
 The architecture described here was reconstructed from the implementation artifacts of the Triage System, as well as documents that describe the design. Each of the various structures that comprise the Triage System, along with their respective elements, interactions, and contexts, are documented as an architectural view.
-
-Each structure of the system, along with its elements, interactions, and context, is documented and presented as an architectural view.
 
 
 ## How the SAD Is Organized
