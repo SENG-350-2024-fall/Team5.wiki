@@ -418,3 +418,6 @@ This section outlines points where the system can be parameterized or reconfigur
 * **Direct PC-to-Service Connections**: Disallowed to ensure all requests pass through secure, managed web servers.
 
 
+
+[SAD Home Page](https://github.com/SENG-350-2024-fall/Team5/wiki/Team5-SAD)
+
