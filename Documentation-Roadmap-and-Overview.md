@@ -26,3 +26,6 @@ This SAD is organized into the following sections:
 4. Other Information
 
 5. Parent View
+
+
+[SAD Home Page](https://github.com/SENG-350-2024-fall/Team5/wiki/Team5-SAD)
