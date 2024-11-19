@@ -1,4 +1,6 @@
 *empty*
+C&C View:  
+![revisedcomponent drawio](https://github.com/user-attachments/assets/c9ab997f-420c-4736-9f42-2ed66e7601e1)
 
 
 Allocation View:  
