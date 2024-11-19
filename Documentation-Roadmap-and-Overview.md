@@ -10,9 +10,9 @@ The architecture described here was reconstructed from the implementation artifa
 This SAD is organized into the following sections:
 * This Documentation Roadmap and Overview provides information about this document and its intended audience. It provides the roadmap and document overview. This section describes how the SAD is organized, and where information may be found.
 * Architecture Background provides information about the software architecture. It describes the background and rationale for the software and architecture. It explains the constraints and influences that led to the current architecture, and it describes the major architectural approaches that have been utilized in the architecture.
-* Views details  
-* Mapping Between Views 
-* Glossary and Acronyms
+* Views describe each of the different structures that comprise the system. Module, C&C, and allocation views are used in this SAD.    
+* Mapping Between Views specifies how elements in one view map to elements in another view.
+* Glossary and Acronyms provides definitions of terms and technical jargon used throughout this document.
 
 
 
