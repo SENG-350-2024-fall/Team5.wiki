@@ -10,3 +10,11 @@ C&C View:
 
 Allocation View:  
 ![deployment drawio](https://github.com/user-attachments/assets/95016f11-0f3b-4142-914e-c23e14000f16)
+
+
+Element Catalog:
+* Location Server
+* Triage Server
+* Authentication Server
+* PC
+* MedicalHistoryDB
