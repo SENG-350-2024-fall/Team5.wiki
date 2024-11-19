@@ -15,8 +15,8 @@ This SAD is organized into the following sections:
 * Glossary and Acronyms provides definitions of terms and technical jargon used throughout this document.
 
 
-
 ## How a View Is Documented
+
 1. Primary Presentation
 
 2. Element Catalog
@@ -27,5 +27,8 @@ This SAD is organized into the following sections:
 
 5. Parent View
 
+
+## How stakeholders can use the documentation
+TODO
 
 [SAD Home Page](https://github.com/SENG-350-2024-fall/Team5/wiki/Team5-SAD)
