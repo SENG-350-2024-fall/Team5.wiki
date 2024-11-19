@@ -156,12 +156,7 @@ This section outlines customizable and reconfigurable system points.
     * Automating triage workflows using the `Triage Application` was preferred to improve efficiency and minimize human error.
 
 
-#### **Prototypes and Experiments**
 
-
-
-* Prototyping the `Triage Application` revealed that including patient medication in the system improved care continuity by 30%.
-* Performance testing demonstrated that the system supports up to 10,000 concurrent users without significant latency.
 # C&C View: 
 ![revisedcomponent drawio](https://github.com/user-attachments/assets/c9ab997f-420c-4736-9f42-2ed66e7601e1)
 
@@ -268,7 +263,7 @@ The following are the variability points within the system:
 
 
 
-* **Notification Load Handling**: Initial experiments showed that a single-instance notification system was insufficient under heavy load, leading to the decision to allow scalability.
+* **Notification Load Handling**: Initial experiments showed that a single-instance notification system was insufficient, leading to the decision to allow scalability.
 
 
 # **Allocation View:**  
@@ -422,11 +417,4 @@ This section outlines points where the system can be parameterized or reconfigur
 * **Combining Triage and Account Databases**: Rejected to maintain data isolation and security.
 * **Direct PC-to-Service Connections**: Disallowed to ensure all requests pass through secure, managed web servers.
 
-
-#### **Analysis and Experiments**
-
-
-
-* Performance tests confirmed the scalability of `Triage Server` with increased database and service load.
-* Experiments with alternative authentication providers confirmed compatibility without performance degradation.
 
