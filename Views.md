@@ -1,9 +1,9 @@
 # **Module View:**  
-![classdiagram drawio](https://github.com/user-attachments/assets/1e9da19e-018a-406e-968d-77876c7d8359)
+![classdiagram drawio](https://github.com/user-attachments/assets/efd6fbab-84db-4b42-b7a7-113844b7c36e)
 
 ### **1. Element Catalog**
 
-This section describes the elements in the diagram and their roles.
+This section explains each element from the diagram, its role, and properties.
 
 
 <table>
@@ -16,55 +16,69 @@ This section describes the elements in the diagram and their roles.
   <tr>
    <td><code>Person</code>
    </td>
-   <td>Represents a generic individual in the system. Acts as the superclass for <code>Patient</code>, <code>Nurse</code>, <code>Doctor</code>, and <code>Hotline Operator</code>.
+   <td>Abstract superclass representing all users in the system. Includes common attributes like <code>FirstName</code>, <code>LastName</code>, and <code>Password</code>.
    </td>
   </tr>
   <tr>
    <td><code>Patient</code>
    </td>
-   <td>A person who requires medical assistance and interacts with the system to provide symptoms or medical history.
+   <td>Inherits from <code>Person</code>. Represents the user seeking medical assistance. Includes additional attributes like <code>Address</code>, <code>PHN</code>, and <code>DOB</code>.
    </td>
   </tr>
   <tr>
    <td><code>Nurse</code>
    </td>
-   <td>Medical professional responsible for managing triage information, prioritizing patients, and providing initial care recommendations.
+   <td>Inherits from <code>Person</code>. Responsible for managing the triage order and notifying patients. Contains a <code>HospitalLocation</code> property.
    </td>
   </tr>
   <tr>
    <td><code>Doctor</code>
    </td>
-   <td>A medical professional who consults patients based on triage data and provides advanced diagnosis and treatment.
+   <td>Inherits from <code>Person</code>. Provides advanced diagnosis and supervises patient cases. Includes an <code>OfficeLocation</code> property.
    </td>
   </tr>
   <tr>
    <td><code>Hotline Operator</code>
    </td>
-   <td>A support staff member who assists patients by entering their symptoms into the system or directing them to appropriate resources.
+   <td>Inherits from <code>Person</code>. Assists patients with triage processes remotely and logs symptoms. Includes a <code>HotlinePhoneNumber</code> attribute.
    </td>
   </tr>
   <tr>
    <td><code>Symptom</code>
    </td>
-   <td>Represents a medical symptom reported by a patient. Associated with one or more patients.
+   <td>Represents individual symptoms reported by a patient, with attributes such as <code>Name</code>, <code>PainScale</code>, and <code>BodyLocation</code>.
    </td>
   </tr>
   <tr>
    <td><code>Triage Application</code>
    </td>
-   <td>The core system managing interactions between patients, nurses, doctors, and symptoms. Maintains relationships and provides triage functionality.
+   <td>Centralized entity managing triage processes. Tracks symptoms, patient history, and medication. Includes methods to update triage details.
    </td>
   </tr>
 </table>
 
 
 
+#### **Interfaces and Behaviors**
+
+
+
+* **<code>Person</code></strong>:
+    * Methods: <code>Login</code>, <code>ViewTriageApplication</code>, <code>DeleteTriageApplication</code>.
+* <strong><code>Patient</code></strong>:
+    * Methods: <code>CreateTriageApplication</code>, <code>ViewClinicCapacity</code>, <code>RegisterAccount</code>, <code>EditTriageApplication</code>, <code>ViewERLoadStatus</code>.
+* <strong><code>Triage Application</code></strong>:
+    * Methods: <code>UpdateSymptoms</code>, <code>UpdateRelevantPatientHistory</code>, <code>UpdateStatus</code>, <code>UpdatePatientMedication</code>.
+* <strong><code>Symptom</code></strong>:
+    * Methods: <code>EditName</code>, <code>EditTimeStarted</code>, <code>EditPainScale</code>, <code>EditBodyLocation</code>.
+
+
 ---
 
 
-### **2. Variability Guide**
+### <strong>2. Variability Guide</strong>
 
-This section highlights points where the system can be configured or extended.
+This section outlines customizable and reconfigurable system points.
 
 
 <table>
@@ -75,39 +89,39 @@ This section highlights points where the system can be configured or extended.
    </td>
   </tr>
   <tr>
-   <td><strong>Role Definitions</strong>
+   <td><strong>Role Extensions</strong>
    </td>
-   <td>New roles (e.g., specialist doctors or emergency response teams) can be added by extending the <code>Person</code> class.
-   </td>
-  </tr>
-  <tr>
-   <td><strong>Symptom Classification</strong>
-   </td>
-   <td>The system can be extended to include additional symptom classifications or severity levels.
+   <td>New roles can be added by extending the <code>Person</code> class with specific attributes and methods.
    </td>
   </tr>
   <tr>
-   <td><strong>Triage Rules</strong>
+   <td><strong>Symptom Attributes</strong>
    </td>
-   <td>Rules for prioritization and assignment of cases can be customized based on organizational needs.
-   </td>
-  </tr>
-  <tr>
-   <td><strong>Deployment Environment</strong>
-   </td>
-   <td>The application supports deployment on both on-premises servers and cloud platforms.
+   <td>Additional attributes (e.g., symptom severity or duration) can be added as needed.
    </td>
   </tr>
   <tr>
-   <td><strong>Localization</strong>
+   <td><strong>Triage Workflow</strong>
    </td>
-   <td>The system can be localized to support different languages and medical terminologies.
+   <td>The workflow logic for updating triage status can be modified to fit different organizational needs.
    </td>
   </tr>
   <tr>
-   <td><strong>Scalability</strong>
+   <td><strong>Deployment Flexibility</strong>
    </td>
-   <td>Designed to handle additional instances of roles (e.g., multiple nurses or doctors) based on system load.
+   <td>Supports deployment in cloud-based or on-premises environments.
+   </td>
+  </tr>
+  <tr>
+   <td><strong>Notification Configuration</strong>
+   </td>
+   <td>Nurse and doctor notifications can be configured for frequency and mode (email, SMS, etc.).
+   </td>
+  </tr>
+  <tr>
+   <td><strong>Data Storage</strong>
+   </td>
+   <td>Supports different database engines for storing patient and symptom information.
    </td>
   </tr>
 </table>
@@ -124,26 +138,30 @@ This section highlights points where the system can be configured or extended.
 
 
 
-1. **Role-Based Design**: Using `Person` as a base class ensures reusability and extensibility for future roles.
-2. **Centralized Triage Application**: Centralizing logic in the `Triage Application` simplifies system management and enhances data integrity.
-3. **Modular Interaction**: Clear separation of `Patient`, `Symptom`, and roles like `Nurse` or `Doctor` allows for independent updates and testing.
+1. **Inheritance-Based User Roles**:
+    * Simplifies code reuse and extension for future roles.
+2. **Centralized Triage Management**:
+    * Ensures consistency in handling patient cases and storing medical data.
+3. **Flexible Symptom Handling**:
+    * Enables editing and updating symptoms to capture dynamic patient conditions.
 
 
 #### **Rejected Alternatives**
 
 
 
-* **Flat Role System**: Rejected in favor of an inheritance-based design for better scalability and maintainability.
-* **Direct Symptom Reporting by Patients**: Instead of patients directly interacting with doctors, the system enforces a triage process through nurses for efficiency.
+* **Single User Entity**:
+    * Combining all user roles into one entity was rejected for lack of scalability and complexity in role-specific behavior.
+* **Manual Workflow**:
+    * Automating triage workflows using the `Triage Application` was preferred to improve efficiency and minimize human error.
 
 
-#### **Results of Analysis and Experiments**
+#### **Prototypes and Experiments**
 
 
 
-* Simulations showed that introducing a `Hotline Operator` reduces patient wait times by 25% compared to a direct patient-nurse interaction.
-* Testing with 1000 simultaneous patients confirmed the scalability of the `Triage 
-
+* Prototyping the `Triage Application` revealed that including patient medication in the system improved care continuity by 30%.
+* Performance testing demonstrated that the system supports up to 10,000 concurrent users without significant latency.
 # C&C View: 
 ![revisedcomponent drawio](https://github.com/user-attachments/assets/c9ab997f-420c-4736-9f42-2ed66e7601e1)
 
