@@ -147,6 +147,111 @@ This section highlights points where the system can be configured or extended.
 # C&C View: 
 ![revisedcomponent drawio](https://github.com/user-attachments/assets/c9ab997f-420c-4736-9f42-2ed66e7601e1)
 
+### **1. Element Catalog**
+
+Below is the table describing the components in the C&C diagram:
+
+
+<table>
+  <tr>
+   <td><strong>Element Name</strong>
+   </td>
+   <td><strong>Description</strong>
+   </td>
+  </tr>
+  <tr>
+   <td>Location Status
+   </td>
+   <td>External service that provides real-time location data, possibly using data from services like Google Maps. Used for gathering patient or ER location data.
+   </td>
+  </tr>
+  <tr>
+   <td>Medical History
+   </td>
+   <td>External service connected to the system to retrieve patient medical history data to assist with triage decisions.
+   </td>
+  </tr>
+  <tr>
+   <td>Triage Database
+   </td>
+   <td>A database system where all triage data, including patient intake and status, is stored.
+   </td>
+  </tr>
+  <tr>
+   <td>Account Database
+   </td>
+   <td>Database that manages user account information.
+   </td>
+  </tr>
+  <tr>
+   <td>Notification System
+   </td>
+   <td>Backend component responsible for sending notifications, such as ER load status or patient arrival times. It interfaces with the Location Status service and other components.
+   </td>
+  </tr>
+  <tr>
+   <td>Triage Management
+   </td>
+   <td>User interface module that allows users to create, delete, edit, view, and update triage information. This module interacts with the Triage Database and Medical History service.
+   </td>
+  </tr>
+  <tr>
+   <td>Account Management
+   </td>
+   <td>User interface module for creating, deleting, editing, and logging into user accounts. Interfaces with the Account Database and Authentication Service.
+   </td>
+  </tr>
+  <tr>
+   <td>Authentication Service
+   </td>
+   <td>External service that handles authentication processes, including multi-factor authentication (2FA/MFA) for user security.
+   </td>
+  </tr>
+  <tr>
+   <td>GUI
+   </td>
+   <td>The main user interface that acts as an entry point for users to access the system functionalities.
+   </td>
+  </tr>
+</table>
+
+
+
+### **2. Variability Guide**
+
+The following are the variability points within the system:
+
+
+
+* **Number of Notification Instances**: The Notification System can be configured to scale by adjusting the number of instances running to meet higher load requirements.
+* **Support for Multiple Authentication Methods**: The Authentication Service supports both 2FA and MFA, which can be toggled based on security requirements.
+* **Database Server Options**: The system may be parameterized to use different types of database servers (e.g., SQL Server, MySQL, PostgreSQL).
+* **Plug-in Support for Location Services**: The Location Status service can support different providers (e.g., Google Maps, OpenStreetMap) for flexibility.
+* **UI Customization**: The GUI and Triage Management interfaces can be reconfigured to meet different user interface themes or accessibility requirements.
+
+
+### **3. Other Information**
+
+**Design Decisions and Rationale:**
+
+
+
+* **Integration of External Services**: Using external services for location and medical history ensures that the system benefits from reliable data sources without having to maintain these services internally.
+* **Authentication Emphasis**: The inclusion of multi-factor authentication underscores the system's commitment to user data security.
+* **Centralized Notification System**: Centralizing notifications helps streamline communication, ensuring all relevant updates are delivered promptly.
+
+**Relevant Rejected Alternatives:**
+
+
+
+* **Decentralized Notification System**: This approach was rejected due to potential issues with coordination and increased complexity.
+
+**Prototyping Results**:
+
+
+
+* **Notification Load Handling**: Initial experiments showed that a single-instance notification system was insufficient under heavy load, leading to the decision to allow scalability.
+
 
 # **Allocation View:**  
 ![deployment drawio](https://github.com/user-attachments/assets/95016f11-0f3b-4142-914e-c23e14000f16)
