@@ -155,7 +155,7 @@ This section outlines customizable and reconfigurable system points.
 * **Manual Workflow**:
     * Automating triage workflows using the `Triage Application` was preferred to improve efficiency and minimize human error.
 
-### **Parent View**  
+#### **Parent View**  
 * Changed version of Class Diagram made in Milestone 2
 
 # C&C View: 
