@@ -41,7 +41,26 @@ This SAD is organized into the following sections:
 5. Parent View
 * If the current view is the refinement of another view, indicate which one
 
-## How stakeholders can use the documentation
-TODO
+## How Stakeholders Can Use the Documentation
+
+### 1. Developers  
+- **Purpose:** Understand the architectural structure to implement, debug, or extend features.  
+- **Use:** Refer to the "Views" section for detailed diagrams of system components and their interactions. Use the "Mapping Between Views" section to understand dependencies and relationships between system layers.  
+- **Outcome:** Streamlined development and effective troubleshooting.
+
+### 2. System Architects  
+- **Purpose:** Review and refine architectural decisions and ensure the system aligns with design constraints and goals.  
+- **Use:** Refer to the "Architecture Background" for the rationale and influences behind the system’s design. Use the "Mapping Between Views" section to analyze dependencies and relationships between different structures.  
+- **Outcome:** Informed architectural planning and strategic decision-making.
+
+### 3. Users  
+- **Purpose:** Gain a high-level understanding of the application’s purpose and functionality.  
+- **Use:** Consult the "Documentation Roadmap and Overview" for an explanation of the system's goals and structure. The "Glossary and Acronyms" section clarifies technical terms for easier understanding.  
+- **Outcome:** Better comprehension of the system's capabilities and effective usage.
+
+### 4. Testers/Quality Assurance Teams  
+- **Purpose:** Identify key areas of the system for validation and testing.  
+- **Use:** Use the "Views" section to identify components and their interactions for integration testing. The "Mapping Between Views" section highlights dependencies that may require additional test coverage.  
+- **Outcome:** Comprehensive test plans and improved system reliability.
 
 [SAD Home Page](https://github.com/SENG-350-2024-fall/Team5/wiki/Team5-SAD)
