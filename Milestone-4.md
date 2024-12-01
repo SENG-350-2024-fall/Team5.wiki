@@ -17,6 +17,7 @@
 | <ul><li>- [ ] complete</li></ul> | Update old system description |  |  |  |
 |  |  |  |  |  |
 | <ul><li>- [ ] complete</li></ul> | Define prototype goals | define prototype goals for milestone 4 that build off of the achievements of milestone 3 |  |  |
+| <ul><li>- [ ] complete</li></ul> | Update old system description |  |  |  |
 
 
 
