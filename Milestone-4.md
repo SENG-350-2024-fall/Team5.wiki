@@ -2,7 +2,7 @@
 
 | completion status | what needs to be done | description | Last Updated | assigned |
 |------|--------|--------|--------|--------|
-| <ul><li>- [ ] complete</li></ul> | Create README | (see examples) |  |  |
+| <ul><li>- [x] complete</li></ul> | Create README | (see examples) |  |  |
 | <ul><li>- [ ] complete</li></ul> | Documentation Roadmap + Overview | (purpose, scope, how SAD is organized, overview, how view documented) |  |  |
 | <ul><li>- [ ] complete</li></ul> | Reference Materials | citations and such (biblio) |  |  |
 | <ul><li>- [ ] complete</li></ul> | Glossary and Acronyms | Jargon/definitions/acronyms  |  |  |
