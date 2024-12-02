@@ -2,6 +2,8 @@
 
 This report evaluates the chosen viewpoints and framework used to develop the Architectural Design (AD), based on a series of critical questions that help assess their alignment with stakeholders' concerns, organizational standards, and project feasibility. The questions were answered at two stages of the project: during the initial phase (A1) and after the framework and viewpoints were more defined (A2). Together, these answers provide insight into the progress made toward addressing the architectural concerns and ensuring the framework's suitability.
 
+The original document can be found [here](https://github.com/SENG-350-2024-fall/Team5/blob/main/Question%20Set.pdf).
+
 ---
 
 ### 1. Do the selected viewpoints and their prescribed models, languages, techniques, evaluation criteria, correspondence rules, and so on, frame the concerns of the stakeholders?
