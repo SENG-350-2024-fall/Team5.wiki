@@ -16,7 +16,7 @@
 | <ul><li>- [ ] complete</li></ul> | Update old UML diagrams |  |  |  |
 | <ul><li>- [ ] complete</li></ul> | Update old system description |  |  |  |
 |  |  |  |  |  |
-| <ul><li>- [ ] complete</li></ul> | Define prototype goals | define prototype goals for milestone 4 that build off of the achievements of milestone 3 |  |  |
+| <ul><li>- [ ] complete</li></ul> | Define prototype goals | define prototype goals for milestone 4 that build off of the achievements of milestone 3 | 2024-12-1 | Muntaj | 
 | <ul><li>- [x] complete</li></ul> | Finish BackEnd | Create APIs for calling backend functions and edit controllers for functionality | 2024-11-24 | Aidan |
 | <ul><li>- [x] complete</li></ul> | Finish Login Page | Finish login page front end |  | Nolan |
 | <ul><li>- [x] complete</li></ul> | Finish Home Page | Create front end for home page | 2024-11-26 | Nolan, Owen, Aidan |
