@@ -8,9 +8,9 @@
 | <ul><li>- [x] complete</li></ul> | Glossary and Acronyms | Jargon/definitions/acronyms  | 2024-11-30 | Muntaj |
 | <ul><li>- [x] complete</li></ul> | Architecture Background | Architecture background based off template | 2024-11-19 | Muntaj |
 | <ul><li>- [x] complete</li></ul> | Views | (Analyst) Modular CNC and allocation views [Adventure Builder example] | 2024-11-19 | Aidan and Nolan |
-| <ul><li>- [ ] complete</li></ul> | Mapping between views |  |  |  |
+| <ul><li>- [ ] complete</li></ul> | Mapping between views | describe how views communicate and interconnect between each other | 2024-12-1 | Muntaj |
 |  |  |  |  |  |
-| <ul><li>- [ ] complete</li></ul> | Check reviews | check over reviews for November 20, 22 (6 step process) |  |  |
+| <ul><li>- [x] complete</li></ul> | Check reviews | check over reviews for November (6 step process) | November 25  | All |
 |  |  |  |  |  |
 | <ul><li>- [x] complete</li></ul> | Update old class diagrams | Update Class diagram for the Views of SAD | 2024-11-19 | Aidan, Nolan |
 | <ul><li>- [ ] complete</li></ul> | Update old UML diagrams |  |  |  |
@@ -30,13 +30,13 @@
 
 # subwikis:
 #### [Team 5 SAD](https://github.com/SENG-350-2024-fall/Team5/wiki/Team5-SAD)
-#### [6 step process]()
+#### [6 step process](https://github.com/SENG-350-2024-fall/Team5/wiki/6-Step-Process)
 
 
 # Modifications to previous work:
 | Date | Change |
 |------|--------|
-| | |
+|  |  |
 
 # Logging:
 | Date | Purpose |
