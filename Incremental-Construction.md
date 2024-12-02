@@ -64,7 +64,7 @@
      - **Admin/Doctor/Nurse Pages:** While still under development, these pages are set to allow medical staff to track and manage triage application statuses and make real-time updates, while barring patients this privilege.
 
 3. **Documentation Updates**
-   - The Software Architecture Document (SAD) has been thoroughly updated to reflect the work completed during Milestone 4. The updates include the integration of both frontend and backend components, updated class and UML diagrams, and a more refined system description.
+   - **SAD:** The Software Architecture Document has been thoroughly updated to reflect the work completed during Milestone 4. The updates include the integration of both frontend and backend components, updated class and UML diagrams, and a more refined system description.
    - **Documented Views:** Various views, including modular components and the interaction between different parts of the application, have been clearly documented. These provide clarity on how the system functions and how different components communicate with each other.
    - **Glossary and Acronyms:** The glossary and acronyms section was updated to include new terminology relevant to Milestone 4, providing clear definitions and explanations.
    - **Architecture Background:** The architecture section of the SAD has been finalized, offering a detailed overview of the system's design and its components.
