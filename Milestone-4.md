@@ -8,7 +8,7 @@
 | <ul><li>- [x] complete</li></ul> | Glossary and Acronyms | Jargon/definitions/acronyms  | 2024-11-30 | Muntaj |
 | <ul><li>- [x] complete</li></ul> | Architecture Background | Architecture background based off template | 2024-11-19 | Muntaj |
 | <ul><li>- [x] complete</li></ul> | Views | (Analyst) Modular CNC and allocation views [Adventure Builder example] | 2024-11-19 | Aidan and Nolan |
-| <ul><li>- [ ] complete</li></ul> | Mapping between views | describe how views communicate and interconnect between each other | 2024-12-1 | Muntaj |
+| <ul><li>- [x] complete</li></ul> | Mapping between views | describe how views communicate and interconnect between each other | 2024-12-1 | Muntaj |
 |  |  |  |  |  |
 | <ul><li>- [x] complete</li></ul> | Check reviews | check over reviews for November (6 step process) | November 25  | All |
 |  |  |  |  |  |
