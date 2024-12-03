@@ -1,6 +1,6 @@
 ### Mapping Between Views
 
-| **Module View**        | **C&C View**            |
+| **[Module View](https://github.com/SENG-350-2024-fall/Team5/wiki/Views#module-view)**        | **[C&C View](https://github.com/SENG-350-2024-fall/Team5/wiki/Views#cc-view)**            |
 |------------------------|-------------------------|
 | Person                 |  account management     |
 | patient                |  account management     |
@@ -10,7 +10,7 @@
 | triage application     |  triage management      |
 | N/A                    |       All others        |
 
-| **Module View**        | **Allocation View**     |
+| **[Module View](https://github.com/SENG-350-2024-fall/Team5/wiki/Views#module-view)**        | **[Allocation View](https://github.com/SENG-350-2024-fall/Team5/wiki/Views#allocation-view)**     |
 |------------------------|-------------------------|
 | Person                 |  <ul><li>account management</li><li>account database</li><li>authentication service</li></ul>     |
 | patient                |  <ul><li>account management</li><li>account database</li></ul>     |
@@ -21,7 +21,7 @@
 | symptom     |  <ul><li>triage management</li><li>triage database</li></ul>    |
 | N/A                    |       All others        |
 
-| **C&C View**           | **Allocation View**     |
+| **[C&C View](https://github.com/SENG-350-2024-fall/Team5/wiki/Views#cc-view)**           | **[Allocation View](https://github.com/SENG-350-2024-fall/Team5/wiki/Views#allocation-view)**     |
 |------------------------|------------------------|
 |  notification system   |   notification system  |
 |  triage management     |   triage management                      |
