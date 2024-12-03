@@ -1,28 +1,30 @@
 ### Mapping Between Views
 
-| **Module View**        | **C&C View**        |
-|------------------------|------------------------|
-|                        |                        |
-|                        |                        |
-|                        |                        |
-|                        |                        |
-|                        |                        |
-|                        |                        |
-|                        |                        |
-|                        |                        |
-|                        |                        |
-|                        |                        |
+| **Module View**        | **C&C View**            |
+|------------------------|-------------------------|
+| Person                 |  account management     |
+| patient                |  account management     |
+| nurse                  |  account management     |
+| doctor                 |  account management     |
+| hotline op             |  triage management      |
+| triage application     |  triage management      |
+| N/A                    |       All others        |
 
 | **Module View**        | **Allocation View**     |
-|------------------------|------------------------|
-|                        |                        |
-|                        |                        |
+|------------------------|-------------------------|
+| Person                 |  <ul><li>account management</li><li>account database</li><li>authentication service</li></ul>     |
+| patient                |  <ul><li>account management</li><li>account database</li></ul>     |
+| nurse                  |  <ul><li>account management</li><li>account database</li></ul>     | 
+| doctor                 |  <ul><li>account management</li><li>account database</li></ul>     |
+| hotline op             |  <ul><li>account management</li><li>account database</li></ul>     |
+| triage application     |  <ul><li>triage management</li><li>triage database</li><li>medical history</li><li>notification system</li></ul>    |
+| symptom     |  <ul><li>triage management</li><li>triage database</li></ul>    |
+| N/A                    |       All others        |
 
-
-| **C&C View**            | **Allocation View**     |
+| **C&C View**           | **Allocation View**     |
 |------------------------|------------------------|
-|                        |                        |
-|                        |                        |
+|  notification system   |                        |
+|  triage management     |                        |
 |                        |                        |
 |                        |                        |
 |                        |                        |
