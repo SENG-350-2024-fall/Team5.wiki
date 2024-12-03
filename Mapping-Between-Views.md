@@ -23,16 +23,15 @@
 
 | **C&C View**           | **Allocation View**     |
 |------------------------|------------------------|
-|  notification system   |                        |
-|  triage management     |                        |
-|                        |                        |
-|                        |                        |
-|                        |                        |
-|                        |                        |
-|                        |                        |
-|                        |                        |
-|                        |                        | 
-|                        |                        |
+|  notification system   |   notification system  |
+|  triage management     |   triage management                      |
+|  account management                      |    account management                     |
+|  location status                      |   <ul><li>location server</li><li>notification system</li><li>medical history</li><li>medical history database</li></ul>                     |
+|  medical history                      |                        |
+|  triage database                      |  triage database                      |
+|  account database                      |  account database                      |
+|  authentication service                      |    authentication server                    |
+
 
 
 
