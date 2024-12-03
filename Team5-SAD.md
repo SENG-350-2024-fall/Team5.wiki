@@ -3,8 +3,6 @@
 SENG 350 T5
 Authors: Owen de Groot, Aidan Watson, Muntaj Gill, Julian Lo, Nolan Curtis
 
-## [READ ME (disclaimers)](https://github.com/SENG-350-2024-fall/Team5/wiki/Disclaimers)
-
 ## Contents
 1. [Documentation Roadmap and Overview](https://github.com/SENG-350-2024-fall/Team5/wiki/Documentation-Roadmap-and-Overview)
 2. [Architecture Background](https://github.com/SENG-350-2024-fall/Team5/wiki/Architecture-Background)
