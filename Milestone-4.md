@@ -21,7 +21,7 @@
 | <ul><li>- [x] complete</li></ul> | Finish Login Page | Finish login page front end |  | Nolan |
 | <ul><li>- [x] complete</li></ul> | Finish Home Page | Create front end for home page | 2024-11-26 | Nolan, Owen, Aidan |
 | <ul><li>- [x] complete</li></ul> | Create Triage Application Creation Page | Front end for triage application and symptom creation page | 2024-11-26 | Aidan |
-| <ul><li>- [ ] complete</li></ul> | Make Triage Application table page for admin use | Front end page to see triage applications, their status and be able to update status and delete application for admin/doctor/nurse use |  | Julian |
+| <ul><li>- [x] complete</li></ul> | Make Triage Application table page for admin use | Front end page to see triage applications, their status and be able to update status and delete application for admin/doctor/nurse use |  | Julian |
 | <ul><li>- [x] complete</li></ul> | Add ER load status to home page | ER load status working on front end of home page | 2024-11-27 | Owen |
 | <ul><li>- [x] complete</li></ul> | Add Triage Status to home page | Add users Triage status and what to do if it's complete on the home page | 2024-11-27 | Owen and Nolan |
 
